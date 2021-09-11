@@ -1,4 +1,4 @@
 Welcome to the CLI-ITU wiki!
 
-# Commit guidelines
+## Commit guidelines
 To be added...
